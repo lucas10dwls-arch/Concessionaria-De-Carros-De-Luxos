@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxuryDrive</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="logotipo-de-carros-de-luxo_20448-238.avif">
+</head>
+<body>
+
+  <nav>
+    <h1>LuxuryDrive</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#carros">Carros</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <div class="hero hidden">
+      <h2>Concessionaria De Carros de Luxos</h2>
+
+      <p>
+        Explore os carros mais exclusivos e poderosos do mundo.
+      </p>
+
+      <button class="btn" onclick="scrollToCars()">
+        Ver Coleção
+      </button>
+    </div>
+  </header>
+
+  <section id="carros">
+
+    <div class="section-title hidden">
+      <h2>Carros Exclusivos</h2>
+      <p>Os modelos mais luxuosos do planeta.</p>
+    </div>
+
+    <div class="cars-grid">
+
+      <div class="car-card hidden">
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1200&auto=format&fit=crop">
+        <div class="car-content">
+          <h3>Lamborghini Aventador</h3>
+          <p>Motor V12 e design agressivo.</p>
+          <div class="car-info">
+            <span>740 CV</span>
+            <span>350 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card hidden">
+        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1200&auto=format&fit=crop">
+        <div class="car-content">
+          <h3>Ferrari SF90</h3>
+          <p>Performance híbrida extrema.</p>
+          <div class="car-info">
+            <span>1000 CV</span>
+            <span>340 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card hidden">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1200&auto=format&fit=crop">
+        <div class="car-content">
+          <h3>Bugatti Chiron</h3>
+          <p>Luxo absoluto e velocidade extrema.</p>
+          <div class="car-info">
+            <span>1500 CV</span>
+            <span>420 km/h</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Rolls Royce Ghost</h3><p>Elegância e conforto premium.</p><div class="car-info"><span>571 CV</span><span>250 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Porsche 911 Turbo S</h3><p>Precisão e potência alemã.</p><div class="car-info"><span>650 CV</span><span>330 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>McLaren 720S</h3><p>Aerodinâmica avançada.</p><div class="car-info"><span>720 CV</span><span>341 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Audi R8</h3><p>Superesportivo com tração quattro.</p><div class="car-info"><span>610 CV</span><span>330 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>BMW i8</h3><p>Design futurista híbrido.</p><div class="car-info"><span>374 CV</span><span>250 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Mercedes AMG GT</h3><p>Luxo esportivo alemão.</p><div class="car-info"><span>585 CV</span><span>318 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Koenigsegg Jesko</h3><p>Hipercarro sueco extremo.</p><div class="car-info"><span>1600 CV</span><span>480 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Aston Martin DBS</h3><p>Estilo britânico refinado.</p><div class="car-info"><span>715 CV</span><span>340 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Pagani Huayra</h3><p>Arte e velocidade em carbono.</p><div class="car-info"><span>730 CV</span><span>383 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1493238792000-8113da705763?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Ferrari Roma</h3><p>Elegância italiana moderna.</p><div class="car-info"><span>620 CV</span><span>320 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Lexus LFA</h3><p>Motor V10 lendário.</p><div class="car-info"><span>560 CV</span><span>325 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Nissan GT-R</h3><p>Performance japonesa icônica.</p><div class="car-info"><span>600 CV</span><span>315 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Chevrolet Corvette C8</h3><p>Supercarro americano moderno.</p><div class="car-info"><span>670 CV</span><span>312 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Tesla Roadster</h3><p>Elétrico extremamente rápido.</p><div class="car-info"><span>1020 CV</span><span>400 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Maserati MC20</h3><p>Luxo italiano contemporâneo.</p><div class="car-info"><span>630 CV</span><span>325 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Bentley Continental GT</h3><p>Grand tourer sofisticado.</p><div class="car-info"><span>650 CV</span><span>335 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Jaguar F-Type</h3><p>Design elegante e esportivo.</p><div class="car-info"><span>575 CV</span><span>300 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Lotus Evija</h3><p>Hipercarro elétrico britânico.</p><div class="car-info"><span>2000 CV</span><span>350 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Rimac Nevera</h3><p>Elétrico mais rápido do mundo.</p><div class="car-info"><span>1914 CV</span><span>412 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Hennessey Venom F5</h3><p>Velocidade extrema americana.</p><div class="car-info"><span>1817 CV</span><span>500 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Ford GT</h3><p>Inspirado em Le Mans.</p><div class="car-info"><span>660 CV</span><span>347 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Alfa Romeo 8C</h3><p>Esportivo italiano raro.</p><div class="car-info"><span>450 CV</span><span>292 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Maybach S680</h3><p>Luxo executivo máximo.</p><div class="car-info"><span>621 CV</span><span>250 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Cadillac Celestiq</h3><p>Sedan elétrico de luxo.</p><div class="car-info"><span>600 CV</span><span>280 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Lucid Air Sapphire</h3><p>Luxo elétrico futurista.</p><div class="car-info"><span>1234 CV</span><span>330 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>BMW M8 Competition</h3><p>Alta performance e luxo.</p><div class="car-info"><span>625 CV</span><span>305 km/h</span></div></div></div>
+
+      <div class="car-card hidden"><img src="https://images.unsplash.com/photo-1485291571150-772bcfc10da5?q=80&w=1200&auto=format&fit=crop"><div class="car-content"><h3>Audi RS7</h3><p>Sedan esportivo premium.</p><div class="car-info"><span>630 CV</span><span>305 km/h</span></div></div></div>
+
+    </div>
+  </section>
+
+  <section id="sobre">
+
+    <div class="about">
+
+      <img class="hidden"
+      src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="about-text hidden">
+
+        <h2>Sobre o Projeto</h2>
+
+        <p>
+          Site desenvolvido com HTML, CSS e JavaScript.
+        </p>
+
+        <p>
+          Visual moderno inspirado nas maiores marcas automotivas.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="configurador">
+
+    <div class="section-title hidden">
+      <h2>Monte Seu Super Carro</h2>
+      <p>Escolha as peças e personalize seu veículo.</p>
+    </div>
+
+    <div class="config-box hidden">
+
+      <div class="config-item">
+        <label>Cor do Carro</label>
+
+        <select id="color">
+          <option value="0">Preto</option>
+          <option value="5000">Vermelho (+R$ 5.000)</option>
+          <option value="8000">Azul Metálico (+R$ 8.000)</option>
+          <option value="12000">Dourado (+R$ 12.000)</option>
+        </select>
+      </div>
+
+      <div class="config-item">
+        <label>Rodas</label>
+
+        <select id="wheels">
+          <option value="0">Padrão</option>
+          <option value="7000">Esportivas (+R$ 7.000)</option>
+          <option value="15000">Fibra de Carbono (+R$ 15.000)</option>
+        </select>
+      </div>
+
+      <div class="config-item">
+        <label>Motor</label>
+
+        <select id="engine">
+          <option value="0">V8</option>
+          <option value="25000">V10 (+R$ 25.000)</option>
+          <option value="50000">V12 (+R$ 50.000)</option>
+        </select>
+      </div>
+
+      <div class="config-item">
+        <label>Interior</label>
+
+        <select id="interior">
+          <option value="0">Couro Standard</option>
+          <option value="12000">Couro Premium (+R$ 12.000)</option>
+          <option value="20000">Fibra de Carbono (+R$ 20.000)</option>
+        </select>
+      </div>
+
+      <div class="price-box">
+        <h3>Preço Final</h3>
+        <h1 id="totalPrice">R$ 1.000.000</h1>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contato">
+
+    <div class="contact hidden">
+      <h2>Entre em Contato</h2>
+
+      <p>
+        Vamos criar um projeto incrível.
+      </p>
+
+      <button class="btn" onclick="showMessage()">
+        Enviar Mensagem
+      </button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 LuxuryDrive</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
